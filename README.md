@@ -20,7 +20,7 @@ I am pursuing an M.Tech in Computer Science and Engineering at the Centre for Ad
 
 I work part-time as the sole web developer and digital operations specialist at [Zeva Makeup Studio](https://zeva-makeup-studio.github.io/) in Lucknow. I build and maintain service pages, client-enquiry forms and payment features, while also supporting local search, social channels and enquiry tracking.
 
-My research explores applied machine learning for privacy-conscious security applications, with an interest in on-device phishing detection. I was a national finalist with a team at Kavach 2023, working on mesh-network app detection.
+My M.Tech research explores a generalized hybrid AI model for privacy-preserving, on-device phishing detection, including model evaluation and robustness. I was a national finalist with a team at Kavach 2023, working on mesh-network app detection.
 
 ## Selected work
 
