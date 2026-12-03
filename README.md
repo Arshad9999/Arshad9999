@@ -42,3 +42,8 @@ My research explores applied machine learning for privacy-conscious security app
 ## Contact
 
 For a collaboration, role or website project, email me at [arshadid135@gmail.com](mailto:arshadid135@gmail.com) or visit my [portfolio](https://arshad9999.github.io/my-portfolio-site/).
+
+
+## Education
+
+- **M.Tech, Computer Science and Engineering** — Centre for Advanced Studies, Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow · 2025–2027 (in progress)
